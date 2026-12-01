@@ -12,7 +12,7 @@
 <ul>
   <li>🎓 Degree in Computer Engineering finished, now completing my Master at UdL (graduating June 2027)</li>
   <li>☕ Java is my main language and the one I enjoy building with the most</li>
-  <li>💼 CURRENT_ROLE: Java software engineer</li>
+  <li>💼 Currently working as a Java software engineer</li>
   <li>🌱 Currently learning: mobile app development with React Native and Docker</li>
 </ul>
 
