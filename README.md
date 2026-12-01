@@ -1,18 +1,24 @@
 <h1 align="center">Hi, I'm Oriol Soldevila 👋</h1>
+
 <p align="center">
-  <strong><code>🎓 Computer Engineering Student at Universitat de Lleida (UdL)</code></strong>
+  <strong>Java developer · Computer Engineering student at Universitat de Lleida (UdL)</strong>
 </p>
 
-<h3 align="left">About Me 😊</h3>
-<ul align="left">
-  <li>🧠 I’m currently learning Machine Learning and Neural Networks</li>
-  <li>🔭 I’m currently working on my own web site</li>
-  <li>🚀 I'm wishing to develop my programming skills</li>
-  <li>📫 How to reach me: oriolsoldevila09@gmail.com</li>
+<p align="center">
+  <a href="mailto:oriolsoldevila09@gmail.com">Email</a> ·
+</p>
+
+<h3>About me</h3>
+<ul>
+  <li>🎓 Degree in Computer Engineering finished, now completing my Master at UdL (graduating June 2027)</li>
+  <li>☕ Java is my main language and the one I enjoy building with the most</li>
+  <li>💼 CURRENT_ROLE: Java software engineer</li>
+  <li>🌱 Currently learning: mobile app development with React Native and Docker</li>
 </ul>
 
-<h3 align="left">Tools & Languages 🫣</h3>
-<a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,css,html,git,github,linux,py,java,idea"/><br>
-</a>
-
+<h3>Tools & languages</h3>
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,idea,py,c,cpp,git,github,linux,html,css" alt="Java, IntelliJ IDEA, Python, C, C++, Git, GitHub, Linux, HTML, CSS"/>
+  </a>
+</p>
